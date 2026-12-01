@@ -4,7 +4,7 @@ title: Kullanım Koşulları
 
 # Rezervy Kullanım Koşulları
 
-**Sürüm 1.4 · Son güncelleme: 20 Ekim 2026**
+**Sürüm 1.5 · Son güncelleme: 1 Aralık 2026**
 
 Bu koşullar, Ali Yakup Karabulut ("Rezervy", "biz") tarafından sunulan Rezervy mobil uygulamasının ("Uygulama") kullanımını düzenler. Uygulama'yı kullanarak bu koşulları kabul etmiş olursun. Kişisel verilerin nasıl işlendiği [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.html) ve [Gizlilik Politikası](gizlilik-politikasi.html)'nda açıklanmıştır.
 
@@ -25,7 +25,7 @@ Randevu alınan hizmeti (saç kesimi, bakım, danışmanlık vb.) **işletme** s
 
 - Randevu talebin, işletmenin ayarına göre ya **hemen onaylanır** ya da **işletmenin onayına** gönderilir. İşletme bekleyen talebi reddedebilir.
 - Bir işletmeden aynı gün için en fazla bir aktif randevu alabilirsin.
-- Randevunu, başlangıcına **12 saat** kalana kadar Uygulama'dan iptal edebilirsin. Daha sonra iptal etmen gerekirse işletmeyle doğrudan iletişime geçmelisin.
+- Randevunu, işletmenin belirlediği ve randevu alırken sana gösterilen süreye (1–48 saat; işletme değiştirmediyse **12 saat**) kadar Uygulama'dan iptal edebilirsin. İşletme bu süreyi sonradan değiştirirse aldığın randevu etkilenmez. Aynı süre içinde randevunu en fazla 3 kez başka bir müsait saate erteleyebilirsin; işletme randevuları elle onaylıyorsa yeni saat yeniden onaya gider. Daha sonra iptal etmen gerekirse işletmeyle doğrudan iletişime geçmelisin.
 - Gitmeyeceğin randevuları zamanında iptal etmen, işletmelerin ve diğer müşterilerin hakkıdır.
 - İşletme, onaylanmış bir randevuyu zorunlu hallerde iptal edebilir. Bu durumda randevu Uygulama'da "İptal edildi" olarak görünür.
 
