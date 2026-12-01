@@ -4,7 +4,7 @@ title: Gizlilik Politikası
 
 # Rezervy Gizlilik Politikası
 
-**Sürüm 1.6 · Son güncelleme: 30 Kasım 2026**
+**Sürüm 1.7 · Son güncelleme: 1 Aralık 2026**
 
 Rezervy ("Uygulama"), işletmelerin hizmetlerini ve personelini tanımladığı, müşterilerin bu işletmelerden randevu aldığı ücretsiz bir mobil uygulamadır. Bu politika, Uygulama'yı kullanırken hangi bilgilerin toplandığını, nasıl kullanıldığını ve haklarını açıklar. Kişisel verilerin işlenmesine ilişkin ayrıntılı bilgi için [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.html)'ne bakabilirsin.
 
@@ -36,6 +36,7 @@ Uygulama konumuna (GPS), rehberine, kamerana veya mikrofonuna erişmez. Fotoğra
 
 - **Randevu aldığın işletme:** Adın soyadın, cep telefonun ve randevu bilgilerin. Bu, randevunun yönetilmesi için gereklidir. İşletme, randevuna gelmediğinde bunu işaretleyebilir (Rezervasyonlarım'da "Gelmedi" olarak görürsün) ve senin hakkında yalnızca kendisinin göreceği kısa bir not tutabilir. Bu bilgiler başka işletmelerle paylaşılmaz.
 - **Hizmet sağlayıcılar:** Sunucu ve veritabanı için Supabase (verileri Avrupa Birliği'nde, Fransa'da tutulur), giriş kodu e-postaları için Google. Bu sağlayıcılar verileri yalnızca bu hizmetleri sunmak için işler.
+- **İşletme linki:** Her işletmenin rezervy-app.github.io adresinde, Uygulama'da zaten herkese açık olan bilgilerini (ad, kategori, adres, telefon, açıklama, logo, hizmetler) gösteren bir sayfası vardır. Sayfa GitHub Pages'te yayınlanır; çerez ve izleme kullanmaz.
 - **Bildirimler:** Telefon bildirimleri Expo (650 Industries, Inc., ABD) üzerinden Apple ve Google'ın bildirim servislerine iletilir. Bildirim metninde müşteri adı ve telefonu yer almaz.
 - **Reklam:** Google AdMob, reklam gösterirken cihaz bilgilerini kendi gizlilik politikasına göre işler: https://policies.google.com/technologies/ads
 - **Yasal zorunluluklar:** Mevzuatın gerektirdiği hallerde yetkili kurumlar.

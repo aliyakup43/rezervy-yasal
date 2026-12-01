@@ -4,7 +4,7 @@ title: KVKK Aydınlatma Metni
 
 # Rezervy — Kişisel Verilerin Korunması Kanunu Kapsamında Aydınlatma Metni
 
-**Sürüm 1.6 · Son güncelleme: 30 Kasım 2026**
+**Sürüm 1.7 · Son güncelleme: 1 Aralık 2026**
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi uyarınca, Rezervy mobil uygulamasını ("Uygulama") kullanan müşteriler, işletme sahipleri ve işletmelerin Uygulama'ya kaydettiği kişiler hakkında bilgilendirme amacıyla hazırlanmıştır.
 
@@ -38,7 +38,7 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. ma
 | Personel (işletme, giriş için e-posta eklediyse) | Kimlik, iletişim ve çalışma | Ad, e-posta adresi, bağlantı durumu ve tarihi, çalışma saatleri, kendi randevuları ve bunlardan hesaplanan doluluk |
 | İşletmelerin elle randevu eklediği kişiler | Kimlik ve iletişim | Ad soyad ve (verildiyse) cep telefonu, randevu bilgileri |
 
-Uygulama; konum servisi (GPS), rehber, mikrofon veya kamera verilerine erişmez. Fotoğraf arşivine yalnızca işletme sahibi logo seçerken, kendi seçtiği tek bir görsel için erişilir. Logolar herkese açık olarak gösterilir; logo olarak bir kişinin fotoğrafını yüklememen önerilir. "Takvime ekle" dediğinde telefonunun kendi takvim penceresi açılır; takvimin okunmaz. "Yol tarifi" dediğinde telefonunun harita uygulamasına yalnızca işletmenin adresi iletilir. Özel nitelikli kişisel veri (sağlık, din, biyometrik veri vb.) toplanmaz; açıklama gibi serbest metin alanlarına bu tür bilgileri yazmaman rica edilir.
+Uygulama; konum servisi (GPS), rehber, mikrofon veya kamera verilerine erişmez. Fotoğraf arşivine yalnızca işletme sahibi logo seçerken, kendi seçtiği tek bir görsel için erişilir. İşletmenin adı, kategorisi, adresi, telefonu, açıklaması, logosu ve hizmetleri Uygulama'da ve işletmeye özel web linkinde herkese açık olarak gösterilir. Logolar herkese açık olarak gösterilir; logo olarak bir kişinin fotoğrafını yüklememen önerilir. "Takvime ekle" dediğinde telefonunun kendi takvim penceresi açılır; takvimin okunmaz. "Yol tarifi" dediğinde telefonunun harita uygulamasına yalnızca işletmenin adresi iletilir. Özel nitelikli kişisel veri (sağlık, din, biyometrik veri vb.) toplanmaz; açıklama gibi serbest metin alanlarına bu tür bilgileri yazmaman rica edilir.
 
 ## 3. İşleme amaçları ve hukuki sebepler
 
@@ -74,6 +74,7 @@ Uygulama; konum servisi (GPS), rehber, mikrofon veya kamera verilerine erişmez.
 | Supabase, Inc. | Veritabanı, kimlik doğrulama ve sunucu altyapısı | Avrupa Birliği (Fransa) |
 | Google LLC | Giriş kodu e-postalarının gönderilmesi | Google'ın veri merkezleri |
 | Expo (650 Industries, Inc.) | Telefon bildirimlerinin iletilmesi (bildirim kayıt kodu ve bildirim metni; metinde müşteri adı ve telefonu yer almaz) | Amerika Birleşik Devletleri |
+| GitHub, Inc. (Microsoft) | İşletme linki sayfasının (rezervy-app.github.io) yayınlanması; sayfayı açanın IP adresi gibi bağlantı kayıtları. Sayfa çerez ve izleme kullanmaz | Amerika Birleşik Devletleri |
 | Apple Inc. | Apple ile giriş ve hesap silinince bağlantının iptali | Apple'ın veri merkezleri |
 | Apple Inc. / Google LLC | Bildirimin cihaza ulaştırılması | Apple ve Google'ın veri merkezleri |
 | Google LLC (AdMob) | Reklam gösterimi ve ölçümü | Google'ın veri merkezleri |
